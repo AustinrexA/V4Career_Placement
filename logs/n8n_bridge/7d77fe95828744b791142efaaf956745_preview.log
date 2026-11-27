@@ -1,0 +1,78 @@
+V4Career pre-scraping preview
+Safety: no Apify actor commands are included in this preview.
+
+
+===== jobspy_preview =====
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_jobspy.py --roles "Software Engineer" "Software Developer" "Graduate Engineer Trainee" "Graduate Trainee" "Cloud Engineer" "IT Support Engineer" "Hr Executive" "Data Analyst" "Data Analyst Intern" "Business Analyst" "Product Analyst" "Data Engineer" --locations Chennai Bangalore Hyderabad --sites indeed naukri linkedin glassdoor bayt --results-per-site 15 --hours-old 48 --dry-run --restart --output-dir E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\logs\n8n_bridge\preview_jobspy
+
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+
+===== six_portals_preview =====
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_six_portals.py --source all --max-results 20 --delay 2 --hours-old 48 --dry-run
+
+2026-11-25 18:19:25,384 INFO Starting jobicy (1/5)
+2026-11-25 18:19:31,823 INFO Jobicy: found=0 inserted=0 updated=0 invalid=0
+2026-11-25 18:19:33,826 INFO Starting arbeitnow (2/5)
+2026-11-25 18:19:37,406 INFO Arbeitnow: found=0 inserted=0 updated=0 invalid=0
+2026-11-25 18:19:39,410 INFO Starting we-work-remotely (3/5)
+2026-11-25 18:19:40,553 INFO We Work Remotely: found=0 inserted=0 updated=0 invalid=0
+2026-11-25 18:19:42,561 INFO Starting remote-ok (4/5)
+2026-11-25 18:19:44,868 INFO Remote OK: found=0 inserted=0 updated=0 invalid=0
+2026-11-25 18:19:46,872 INFO Starting working-nomads (5/5)
+2026-11-25 18:19:50,018 INFO Working Nomads: found=0 inserted=0 updated=0 invalid=0
+{
+  "selected_sources": [
+    "jobicy",
+    "arbeitnow",
+    "we-work-remotely",
+    "remote-ok",
+    "working-nomads"
+  ],
+  "succeeded": 5,
+  "failed": 0,
+  "results": [
+    {
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "dry_run": true,
+      "invalid_records_skipped": 0
+    },
+    {
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "dry_run": true,
+      "invalid_records_skipped": 0
+    },
+    {
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "dry_run": true,
+      "invalid_records_skipped": 0
+    },
+    {
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "dry_run": true,
+      "invalid_records_skipped": 0
+    },
+    {
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "dry_run": true,
+      "invalid_records_skipped": 0
+    }
+  ],
+  "failures": []
+}

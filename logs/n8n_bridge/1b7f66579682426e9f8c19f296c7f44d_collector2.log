@@ -1,0 +1,66 @@
+Stage: collector2
+Started: 2026-11-26T04:06:17.115898+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_source_apify.py --source COLLECTOR2 --keyword "IT jobs" --location India --max-results 20 --hours-old 48
+
+2026-11-26 09:36:18,502 INFO Starting Actor for source=TimesJobs actor=unfenced-group~timesjobs-scraper requested_max=20
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> Status: RUNNING, Message: 
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:19.513Z [33mACTOR: [39mPulling container image of build diHGiHxRCvBQCHZTS from registry.
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:22.471Z [33mACTOR: [39mCreating container.
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:22.541Z [33mACTOR: [39mStarting container.
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:22.543Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:23.450Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.4"}[39m
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:23.538Z [32mINFO[39m  TimesJobs API Scraper starting[90m {"endpoint":"https://tjapi.timesjobs.com/search/api/v1/search/jobs/list","searchQuery":"IT jobs","location":"India","maxResults":20,"enrichDetails":true,"datePosted":"any"}[39m
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:23.566Z [32mINFO[39m  Fetching page 1[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:24.401Z [32mINFO[39m  Page 1/869 — 10 jobs (8688 total)
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:31.457Z [32mINFO[39m  Fetching page 2[90m {"keyword":"IT jobs","location":"India"}[39m
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:31.803Z [32mINFO[39m  Page 2/869 — 10 jobs (8688 total)
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:39.725Z [32mINFO[39m  Done. Total jobs scraped: 20
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> 2026-11-26T04:06:39.870Z [32mINFO[39m  [OUTPUT] Written — totalJobs=20
+[36m[apify.timesjobs-scraper runId:9XmMsqXH265g2npcj][0m -> Status: SUCCEEDED, Message: 
+2026-11-26 09:36:47,572 INFO Database connection pool initialized (engine=postgres, min_size=1, max_size=5)
+2026-11-26 09:36:48,368 INFO Collection complete source=TimesJobs found=0 skipped=20
+2026-11-26 09:36:48,377 INFO Starting Actor for source=Hirist actor=s_actors~hirist-jobs-scraper requested_max=20
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> Status: RUNNING, Message: 
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> 2026-11-26T04:06:49.390Z [33mACTOR: [39mPulling container image of build aarZd22RRY9kb8xgG from registry.
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> 2026-11-26T04:06:51.071Z [33mACTOR: [39mCreating container.
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> 2026-11-26T04:06:51.124Z [33mACTOR: [39mStarting container.
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> 2026-11-26T04:06:51.125Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> 2026-11-26T04:06:52.028Z Actor is running on the Apify platform, `disable_browser_sandbox` was changed to True.
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> 2026-11-26T04:06:52.029Z [90m[apify][0m [32mINFO [0m Initializing Actor [90m({"apify_sdk_version": "4.3.0", "apify_client_version": "3.5.1", "crawlee_version": "1.11.2", "python_version": "3.13.17", "os": "linux", "is_running_in_ipython": false})[0m
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> 2026-11-26T04:06:53.073Z [90m[apify][0m [32mINFO [0m "IT jobs" is not a Hirist skill tag: title search.
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> 2026-11-26T04:07:01.475Z [90m[apify][0m [32mINFO [0m Listing "IT jobs": 80 job(s); Hirist counts 81.
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> 2026-11-26T04:07:01.476Z [90m[apify][0m [32mINFO [0m Done: 80 job(s), 80 with recruiter activity, 34 with company rating, from 1 listing(s); 81 job(s) checked, 0 filtered out (free), 1 repost(s) skipped. Requests: {'requests': 153, 'retries': 0, 'failed': 0, 'viaProxy': 0}
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> Status: RUNNING, Message: Done: 80 job(s), 80 with recruiter activity, 34 with company rating, from 1 listing(s); 81 job(s) checked, 0 filtered out (free), 1 repost(s) skipped.
+[36m[apify.hirist-jobs-scraper runId:rARW0uTkfi8dJrZgu][0m -> 2026-11-26T04:07:01.527Z [90m[apify][0m [32mINFO [0m Exiting Actor [90m({"exit_code": 0})[0m
+2026-11-26 09:37:10,792 ERROR Collector COLLECTOR2 source Hirist failed: could not determine data type of parameter $14
+{
+  "source": "TimesJobs",
+  "records_found": 0,
+  "records_skipped": 20,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "collector": "COLLECTOR2",
+  "target_per_portal": 20,
+  "succeeded": 1,
+  "failed": 1,
+  "partial_success": true,
+  "results": [
+    {
+      "source": "TimesJobs",
+      "records_found": 0,
+      "records_skipped": 20,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    }
+  ],
+  "failures": [
+    {
+      "source": "Hirist",
+      "error": "could not determine data type of parameter $14"
+    }
+  ]
+}

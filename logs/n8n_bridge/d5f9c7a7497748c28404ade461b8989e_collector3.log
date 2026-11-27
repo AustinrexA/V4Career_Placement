@@ -1,0 +1,131 @@
+Stage: collector3
+Started: 2026-11-26T04:07:17.523882+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_source_apify.py --source COLLECTOR3 --keyword "IT jobs" --location India --max-results 20 --hours-old 48
+
+2026-11-26 09:37:18,929 INFO Starting Actor for source=Instahyre actor=themineworks~instahyre-jobs-scraper requested_max=20
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> Status: RUNNING, Message: 
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> 2026-11-26T04:07:20.053Z [33mACTOR: [39mPulling container image of build NahS0sJlwxULeOTRu from registry.
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> 2026-11-26T04:07:20.745Z [33mACTOR: [39mCreating container.
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> 2026-11-26T04:07:20.859Z [33mACTOR: [39mStarting container.
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> 2026-11-26T04:07:20.861Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> 2026-11-26T04:07:23.570Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.4"}[39m
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> 2026-11-26T04:07:23.803Z [32mINFO[39m  Fetching (unfiltered) offset=0
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> 2026-11-26T04:07:27.379Z [32mINFO[39m  Done. delivered=20 charged=20 failed=0
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> 2026-11-26T04:07:27.383Z [32mINFO[39m  \u2705 20 jobs delivered. If this saved you time, a quick review genuinely helps: https://apify.com/themineworks/instahyre-jobs-scraper#reviews
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> 2026-11-26T04:07:27.387Z [32mINFO[39m  Want this refreshed automatically? Apify Console -> this Actor -> Schedules -> Add schedule -> pick how often (e.g. daily) -> Save. It reruns with the same input on autopilot, no code required. Full steps in the README’s "Run on a schedule" section.
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> 2026-11-26T04:07:27.388Z [32mINFO[39m  [Status message]: 20 jobs delivered. Useful? Leave a review: https://apify.com/themineworks/instahyre-jobs-scraper
+[36m[apify.instahyre-jobs-scraper runId:qyEOUrtd0B9TldXCx][0m -> Status: SUCCEEDED, Message: 20 jobs delivered. Useful? Leave a review: https://apify.com/themineworks/instahyre-jobs-scraper
+2026-11-26 09:37:35,059 INFO Database connection pool initialized (engine=postgres, min_size=1, max_size=5)
+2026-11-26 09:37:35,812 INFO Collection complete source=Instahyre found=0 skipped=23
+2026-11-26 09:37:35,817 INFO Starting Actor for source=Freshersworld actor=shahidirfan~freshersworld-jobs-scraper requested_max=20
+[36m[apify.freshersworld-jobs-scraper runId:KKptTvbd7AjAUiOif][0m -> Status: RUNNING, Message: 
+[36m[apify.freshersworld-jobs-scraper runId:KKptTvbd7AjAUiOif][0m -> 2026-11-26T04:07:36.746Z [33mACTOR: [39mPulling container image of build Pv6FFHkdFHiT70KME from registry.
+[36m[apify.freshersworld-jobs-scraper runId:KKptTvbd7AjAUiOif][0m -> 2026-11-26T04:07:37.879Z [33mACTOR: [39mCreating container.
+[36m[apify.freshersworld-jobs-scraper runId:KKptTvbd7AjAUiOif][0m -> 2026-11-26T04:07:37.942Z [33mACTOR: [39mStarting container.
+[36m[apify.freshersworld-jobs-scraper runId:KKptTvbd7AjAUiOif][0m -> 2026-11-26T04:07:37.944Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.freshersworld-jobs-scraper runId:KKptTvbd7AjAUiOif][0m -> 2026-11-26T04:07:38.568Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.4"}[39m
+[36m[apify.freshersworld-jobs-scraper runId:KKptTvbd7AjAUiOif][0m -> 2026-11-26T04:07:38.680Z [32mINFO[39m  Search mode: keyword and location. Target: 20 listings, up to 1 pages.
+[36m[apify.freshersworld-jobs-scraper runId:KKptTvbd7AjAUiOif][0m -> 2026-11-26T04:07:45.562Z [32mINFO[39m  Page 1: saved 19 listings, 19 with full details. Total: 19/20.
+[36m[apify.freshersworld-jobs-scraper runId:KKptTvbd7AjAUiOif][0m -> 2026-11-26T04:07:46.563Z [32mINFO[39m  Finished. Saved 19 unique listings. Duplicates skipped: 0.
+[36m[apify.freshersworld-jobs-scraper runId:KKptTvbd7AjAUiOif][0m -> Status: SUCCEEDED, Message: 
+2026-11-26 09:37:55,125 INFO Collection complete source=Freshersworld found=0 skipped=19
+2026-11-26 09:37:55,132 INFO Starting Actor for source=Internshala actor=automation-lab~internshala-scraper requested_max=20
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> Status: RUNNING, Message: 
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:07:56.102Z [33mACTOR: [39mPulling container image of build CD7DeyySccEmEBDbv from registry.
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:07:56.104Z [33mACTOR: [39mCreating container.
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:07:56.157Z [33mACTOR: [39mStarting container.
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:07:56.158Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:07:58.131Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.1","apifyClientVersion":"2.23.2","crawleeVersion":"3.16.0","osType":"Linux","nodeVersion":"v22.23.5"}[39m
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:07:58.274Z [32mINFO[39m  Actor Health terminal webhook registered
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:07:58.309Z [32mINFO[39m  Fetching page 1: https://internshala.com/jobs/it-jobs-jobs/
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:07:59.387Z [32mINFO[39m  "IT jobs" is not an Internshala category; using keyword search https://internshala.com/jobs/keywords-it%20jobs/
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:08:04.010Z [32mINFO[39m  Page 1: 40 listings, 20 new matches. Total: 20
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:08:04.011Z [32mINFO[39m  Got 20 of 20 listings.
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> Status: RUNNING, Message: Got 20 of 20 listings.
+[36m[apify.internshala-scraper runId:8DZ71qTNRgbjPvDz4][0m -> 2026-11-26T04:08:04.012Z [32mINFO[39m  [Status message]: Got 20 of 20 listings.
+2026-11-26 09:38:11,243 INFO Collection complete source=Internshala found=0 skipped=20
+2026-11-26 09:38:11,249 INFO Starting Actor for source=Shine actor=bovi~shine-scraper requested_max=20
+[36m[apify.shine-scraper runId:3Yh6QhHqMWh4XVWPg][0m -> Status: RUNNING, Message: 
+[36m[apify.shine-scraper runId:3Yh6QhHqMWh4XVWPg][0m -> 2026-11-26T04:08:12.270Z [33mACTOR: [39mPulling container image of build G5SUEBEmzbNE2lFcs from registry.
+[36m[apify.shine-scraper runId:3Yh6QhHqMWh4XVWPg][0m -> 2026-11-26T04:08:13.415Z [33mACTOR: [39mCreating container.
+[36m[apify.shine-scraper runId:3Yh6QhHqMWh4XVWPg][0m -> 2026-11-26T04:08:13.468Z [33mACTOR: [39mStarting container.
+[36m[apify.shine-scraper runId:3Yh6QhHqMWh4XVWPg][0m -> 2026-11-26T04:08:13.470Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.shine-scraper runId:3Yh6QhHqMWh4XVWPg][0m -> 2026-11-26T04:08:14.658Z Actor is running on the Apify platform, `disable_browser_sandbox` was changed to True.
+[36m[apify.shine-scraper runId:3Yh6QhHqMWh4XVWPg][0m -> 2026-11-26T04:08:14.661Z [90m[apify][0m [32mINFO [0m Initializing Actor [90m({"apify_sdk_version": "3.4.1", "apify_client_version": "2.5.1", "crawlee_version": "1.11.1", "python_version": "3.13.17", "os": "linux", "is_running_in_ipython": false})[0m
+[36m[apify.shine-scraper runId:3Yh6QhHqMWh4XVWPg][0m -> 2026-11-26T04:08:51.912Z [90m[apify][0m [32mINFO [0m Exiting Actor [90m({"exit_code": 0})[0m
+[36m[apify.shine-scraper runId:3Yh6QhHqMWh4XVWPg][0m -> Status: SUCCEEDED, Message: 
+2026-11-26 09:39:00,089 INFO Collection complete source=Shine found=0 skipped=20
+{
+  "source": "Instahyre",
+  "records_found": 0,
+  "records_skipped": 23,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "source": "Freshersworld",
+  "records_found": 0,
+  "records_skipped": 19,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "source": "Internshala",
+  "records_found": 0,
+  "records_skipped": 20,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "source": "Shine",
+  "records_found": 0,
+  "records_skipped": 20,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "collector": "COLLECTOR3",
+  "target_per_portal": 20,
+  "succeeded": 4,
+  "failed": 0,
+  "partial_success": false,
+  "results": [
+    {
+      "source": "Instahyre",
+      "records_found": 0,
+      "records_skipped": 23,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    },
+    {
+      "source": "Freshersworld",
+      "records_found": 0,
+      "records_skipped": 19,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    },
+    {
+      "source": "Internshala",
+      "records_found": 0,
+      "records_skipped": 20,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    },
+    {
+      "source": "Shine",
+      "records_found": 0,
+      "records_skipped": 20,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    }
+  ],
+  "failures": []
+}

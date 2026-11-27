@@ -1,0 +1,133 @@
+Stage: collector3
+Started: 2026-11-25T10:59:17.347472+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_source_apify.py --source COLLECTOR3 --keyword "IT jobs" --location India --max-results 20 --hours-old 48
+
+2026-11-25 16:29:18,234 INFO Starting Actor for source=Instahyre actor=themineworks~instahyre-jobs-scraper requested_max=20
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> Status: RUNNING, Message: 
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> 2026-11-25T10:59:20.021Z [33mACTOR: [39mPulling container image of build NahS0sJlwxULeOTRu from registry.
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> 2026-11-25T10:59:20.664Z [33mACTOR: [39mCreating container.
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> 2026-11-25T10:59:20.721Z [33mACTOR: [39mStarting container.
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> 2026-11-25T10:59:20.722Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> 2026-11-25T10:59:22.488Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.4"}[39m
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> 2026-11-25T10:59:22.627Z [32mINFO[39m  Fetching (unfiltered) offset=0
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> 2026-11-25T10:59:28.398Z [32mINFO[39m  Done. delivered=20 charged=20 failed=0
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> 2026-11-25T10:59:28.399Z [32mINFO[39m  \u2705 20 jobs delivered. If this saved you time, a quick review genuinely helps: https://apify.com/themineworks/instahyre-jobs-scraper#reviews
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> 2026-11-25T10:59:28.400Z [32mINFO[39m  Want this refreshed automatically? Apify Console -> this Actor -> Schedules -> Add schedule -> pick how often (e.g. daily) -> Save. It reruns with the same input on autopilot, no code required. Full steps in the README’s "Run on a schedule" section.
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> 2026-11-25T10:59:28.401Z [32mINFO[39m  [Status message]: 20 jobs delivered. Useful? Leave a review: https://apify.com/themineworks/instahyre-jobs-scraper
+[36m[apify.instahyre-jobs-scraper runId:i3jg17XXIwSe0uC6g][0m -> Status: SUCCEEDED, Message: 20 jobs delivered. Useful? Leave a review: https://apify.com/themineworks/instahyre-jobs-scraper
+2026-11-25 16:29:35,294 INFO Database connection pool initialized (engine=postgres, min_size=1, max_size=5)
+2026-11-25 16:29:35,905 INFO Collection complete source=Instahyre found=0 skipped=23
+2026-11-25 16:29:35,912 INFO Starting Actor for source=Freshersworld actor=shahidirfan~freshersworld-jobs-scraper requested_max=20
+[36m[apify.freshersworld-jobs-scraper runId:mDYgNNRCKdXoQsDh5][0m -> Status: RUNNING, Message: 
+[36m[apify.freshersworld-jobs-scraper runId:mDYgNNRCKdXoQsDh5][0m -> 2026-11-25T10:59:37.576Z [33mACTOR: [39mPulling container image of build Pv6FFHkdFHiT70KME from registry.
+[36m[apify.freshersworld-jobs-scraper runId:mDYgNNRCKdXoQsDh5][0m -> 2026-11-25T10:59:38.731Z [33mACTOR: [39mCreating container.
+[36m[apify.freshersworld-jobs-scraper runId:mDYgNNRCKdXoQsDh5][0m -> 2026-11-25T10:59:38.803Z [33mACTOR: [39mStarting container.
+[36m[apify.freshersworld-jobs-scraper runId:mDYgNNRCKdXoQsDh5][0m -> 2026-11-25T10:59:38.804Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.freshersworld-jobs-scraper runId:mDYgNNRCKdXoQsDh5][0m -> 2026-11-25T10:59:39.520Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.4"}[39m
+[36m[apify.freshersworld-jobs-scraper runId:mDYgNNRCKdXoQsDh5][0m -> 2026-11-25T10:59:39.627Z [32mINFO[39m  Search mode: keyword and location. Target: 20 listings, up to 1 pages.
+[36m[apify.freshersworld-jobs-scraper runId:mDYgNNRCKdXoQsDh5][0m -> 2026-11-25T10:59:44.939Z [32mINFO[39m  Page 1: saved 19 listings, 19 with full details. Total: 19/20.
+[36m[apify.freshersworld-jobs-scraper runId:mDYgNNRCKdXoQsDh5][0m -> 2026-11-25T10:59:45.944Z [32mINFO[39m  Finished. Saved 19 unique listings. Duplicates skipped: 0.
+[36m[apify.freshersworld-jobs-scraper runId:mDYgNNRCKdXoQsDh5][0m -> Status: SUCCEEDED, Message: 
+2026-11-25 16:29:53,393 INFO Collection complete source=Freshersworld found=0 skipped=19
+2026-11-25 16:29:53,398 INFO Starting Actor for source=Internshala actor=automation-lab~internshala-scraper requested_max=20
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> Status: RUNNING, Message: 
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T10:59:55.066Z [33mACTOR: [39mPulling container image of build CD7DeyySccEmEBDbv from registry.
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T10:59:57.189Z [33mACTOR: [39mCreating container.
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T10:59:57.238Z [33mACTOR: [39mStarting container.
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T10:59:57.239Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T10:59:58.448Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.1","apifyClientVersion":"2.23.2","crawleeVersion":"3.16.0","osType":"Linux","nodeVersion":"v22.23.5"}[39m
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T10:59:58.591Z [32mINFO[39m  Actor Health terminal webhook registered
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T10:59:58.650Z [32mINFO[39m  Fetching page 1: https://internshala.com/jobs/it-jobs-jobs/
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T10:59:59.955Z [32mINFO[39m  "IT jobs" is not an Internshala category; using keyword search https://internshala.com/jobs/keywords-it%20jobs/
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T11:00:06.013Z [32mINFO[39m  Page 1: 40 listings, 20 new matches. Total: 20
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T11:00:06.022Z [32mINFO[39m  Got 20 of 20 listings.
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> 2026-11-25T11:00:06.025Z [32mINFO[39m  [Status message]: Got 20 of 20 listings.
+[36m[apify.internshala-scraper runId:lXk7GuYg10hzOddV6][0m -> Status: SUCCEEDED, Message: Got 20 of 20 listings.
+2026-11-25 16:30:12,707 INFO Collection complete source=Internshala found=0 skipped=20
+2026-11-25 16:30:12,713 INFO Starting Actor for source=Shine actor=bovi~shine-scraper requested_max=20
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> Status: RUNNING, Message: 
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> 2026-11-25T11:00:14.480Z [33mACTOR: [39mPulling container image of build G5SUEBEmzbNE2lFcs from registry.
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> 2026-11-25T11:00:28.964Z [33mACTOR: [39mCreating container.
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> 2026-11-25T11:00:30.439Z [33mACTOR: [39mStarting container.
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> 2026-11-25T11:00:30.441Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> 2026-11-25T11:00:32.930Z Actor is running on the Apify platform, `disable_browser_sandbox` was changed to True.
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> 2026-11-25T11:00:32.932Z [90m[apify][0m [32mINFO [0m Initializing Actor [90m({"apify_sdk_version": "3.4.1", "apify_client_version": "2.5.1", "crawlee_version": "1.11.1", "python_version": "3.13.17", "os": "linux", "is_running_in_ipython": false})[0m
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> 2026-11-25T11:01:48.122Z [90m[apify][0m [33mWARN [0m Shine job detail request failed (https://www.shine.com/jobs/it-recruiter/converse-placement-services-india-private-limited/19955583): HTTP Error 403:
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> 2026-11-25T11:01:56.068Z [90m[apify][0m [33mWARN [0m Shine job detail request failed (https://www.shine.com/jobs/it-inside-sales/usam-technology-solutions/20103326): HTTP Error 403:
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> 2026-11-25T11:01:56.147Z [90m[apify][0m [32mINFO [0m Exiting Actor [90m({"exit_code": 0})[0m
+[36m[apify.shine-scraper runId:lXh1lLYIRXembrPLG][0m -> Status: SUCCEEDED, Message: 
+2026-11-25 16:32:03,597 INFO Collection complete source=Shine found=1 skipped=19
+{
+  "source": "Instahyre",
+  "records_found": 0,
+  "records_skipped": 23,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "source": "Freshersworld",
+  "records_found": 0,
+  "records_skipped": 19,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "source": "Internshala",
+  "records_found": 0,
+  "records_skipped": 20,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "source": "Shine",
+  "records_found": 1,
+  "records_skipped": 19,
+  "found": 1,
+  "inserted": 1,
+  "updated": 0
+}
+{
+  "collector": "COLLECTOR3",
+  "target_per_portal": 20,
+  "succeeded": 4,
+  "failed": 0,
+  "partial_success": false,
+  "results": [
+    {
+      "source": "Instahyre",
+      "records_found": 0,
+      "records_skipped": 23,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    },
+    {
+      "source": "Freshersworld",
+      "records_found": 0,
+      "records_skipped": 19,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    },
+    {
+      "source": "Internshala",
+      "records_found": 0,
+      "records_skipped": 20,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    },
+    {
+      "source": "Shine",
+      "records_found": 1,
+      "records_skipped": 19,
+      "found": 1,
+      "inserted": 1,
+      "updated": 0
+    }
+  ],
+  "failures": []
+}

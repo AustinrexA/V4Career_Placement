@@ -1,0 +1,4 @@
+Stage: jobspy
+Started: 2026-11-25T10:50:03.231339+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_jobspy.py --roles "Software Engineer" "Software Developer" "Graduate Engineer Trainee" "Graduate Trainee" "Cloud Engineer" "IT Support Engineer" "Hr Executive" "Data Analyst" "Data Analyst Intern" "Business Analyst" "Product Analyst" "Data Engineer" --locations Chennai Bangalore Hyderabad --sites indeed naukri linkedin glassdoor bayt --results-per-site 15 --hours-old 48 --restart
+

@@ -1,0 +1,131 @@
+Stage: collector1
+Started: 2026-11-26T04:04:46.910240+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_source_apify.py --source COLLECTOR1 --keyword "IT jobs" --location India --max-results 20 --hours-old 48
+
+2026-11-26 09:34:48,586 INFO Starting Actor for source=CutShort actor=silentflow~cutshort-jobs-scraper requested_max=20
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> Status: RUNNING, Message: 
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:49.772Z [33mACTOR: [39mPulling container image of build vuSmbc2JL7DQN67G7 from registry.
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:50.301Z [33mACTOR: [39mCreating container.
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:50.359Z [33mACTOR: [39mStarting container.
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:50.360Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:50.428Z 2026/11/26 04:04:50 \U0001f50d Starting Cutshort Jobs Scraper...
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:50.517Z 2026/11/26 04:04:50 \U0001f4e5 Input loaded
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:50.518Z 2026/11/26 04:04:50 \U0001f50e Keywords: IT jobs
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:50.518Z 2026/11/26 04:04:50 \U0001f522 Max jobs: 20
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:52.914Z 2026/11/26 04:04:52 \U0001f50e "IT jobs": Cutshort category it-risk-jobs
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:57.956Z 2026/11/26 04:04:57   \U0001f4c4 it-risk-jobs page 1: 4 new jobs (total: 4)
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:04:59.336Z 2026/11/26 04:04:59   \U0001f4c4 it-risk-jobs-in-bangalore-bengaluru page 1: 0 new jobs (total: 4)
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:05:00.377Z 2026/11/26 04:05:00   \U0001f4c4 it-risk-jobs-in-pune page 1: 0 new jobs (total: 4)
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:05:00.745Z 2026/11/26 04:05:00   \U0001f4c4 it-risk-jobs-in-chennai page 1: 0 new jobs (total: 4)
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:05:00.745Z 2026/11/26 04:05:00 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:05:00.746Z 2026/11/26 04:05:00 \U0001f389 Scraping completed!
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:05:00.746Z 2026/11/26 04:05:00 \U0001f4ca Jobs saved: 4
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:05:00.747Z 2026/11/26 04:05:00 \u23f1\ufe0f Duration: 10s
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> 2026-11-26T04:05:00.747Z 2026/11/26 04:05:00 \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501
+[36m[apify.cutshort-jobs-scraper runId:HYe8d1b61Tc1fia0d][0m -> Status: SUCCEEDED, Message: \u2705 4 Cutshort jobs saved.
+2026-11-26 09:35:07,371 INFO Database connection pool initialized (engine=postgres, min_size=1, max_size=5)
+2026-11-26 09:35:08,038 INFO Collection complete source=CutShort found=0 skipped=4
+2026-11-26 09:35:08,052 INFO Starting Actor for source=Wellfound actor=cprussin~wellfound-jobs requested_max=20
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> Status: RUNNING, Message: 
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:09.044Z [33mACTOR: [39mPulling container image of build RZ6wQRGXPRD6hUWni from registry.
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:09.731Z [33mACTOR: [39mCreating container.
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:09.794Z [33mACTOR: [39mStarting container.
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:09.796Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:11.245Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.4"}[39m
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:11.339Z [32mINFO[39m  1 search(es), up to 20 jobs in total, 3 page(s) per search.
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:11.341Z [32mINFO[39m  Search: https://wellfound.com/role/l/it-jobs/india
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:11.397Z [32mINFO[39m  Using Apify Proxy.
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:11.785Z [33mWARN[39m  Request failed (HTTP 429 from https://wellfound.com/role/l/it-jobs/india: captcha); new session, retry 1/6 in 1000ms
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:13.170Z [33mWARN[39m  Request failed (HTTP 429 from https://wellfound.com/role/l/it-jobs/india: captcha); new session, retry 2/6 in 1000ms
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:14.527Z [33mWARN[39m  Request failed (HTTP 429 from https://wellfound.com/role/l/it-jobs/india: captcha); new session, retry 3/6 in 1000ms
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:17.117Z [33mWARN[39m  it-jobs @ india: Wellfound has no listing page for it-jobs @ india (redirected to https://wellfound.com/location/india). Check the role/location slug.
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:17.117Z [31mERROR[39m Run failed
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:17.118Z   All searches failed: Wellfound has no listing page for it-jobs @ india (redirected to https://wellfound.com/location/india). Check the role/location slug.
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:17.119Z   [90m    at runJobs (file:///usr/src/app/dist/run.js:153:15)[39m
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:17.120Z   [90m    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)[39m
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:17.120Z   [90m    at async file:///usr/src/app/dist/main.js:85:19[39m
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> 2026-11-26T04:05:17.121Z [31mERROR[39m [Status message]: All searches failed: Wellfound has no listing page for it-jobs @ india (redirected to https://wellfound.com/location/india). Check the role/location slug.
+[36m[apify.wellfound-jobs runId:5Lr8ewK7KhVficNja][0m -> Status: FAILED, Message: 
+2026-11-26 09:35:23,463 ERROR Collector COLLECTOR1 source Wellfound failed: Actor run did not succeed: FAILED
+2026-11-26 09:35:23,467 INFO Starting Actor for source=Unstop actor=data_daemon~unstop-scraper requested_max=20
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> Status: RUNNING, Message: 
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:24.536Z [33mACTOR: [39mPulling container image of build JTnaGGEUsJhoHYt6x from registry.
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:25.030Z [33mACTOR: [39mCreating container.
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:25.090Z [33mACTOR: [39mStarting container.
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:25.091Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:26.299Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.25.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v24.22.1"}[39m
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:26.448Z [32mINFO[39m  Reading "searchQuery" as "searchTerms".
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:26.449Z [32mINFO[39m  Reading "maxItems" as "maxResults".
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:26.451Z [32mINFO[39m  Starting Unstop scraper[90m {"opportunityTypes":["jobs","internships"],"searchTerms":["IT jobs"],"workplaceTypes":[],"locations":[],"includeDescription":true,"maxResultsPerSearch":50,"maxResults":20,"onlyNewSinceLastRun":false,"skipIds":0}[39m
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:29.997Z [32mINFO[39m  jobs "IT jobs" page 1: 100 listings, 50 to save[90m {"total":998}[39m
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:30.137Z [32mINFO[39m  Reached maxResults, stopping.[90m {"pushed":20}[39m
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:30.137Z [32mINFO[39m  Done[90m {"found":50,"pushed":20,"byType":{"job":20},"skippedSeen":0,"skippedByInput":0,"skippedFiltered":0}[39m
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> 2026-11-26T04:05:30.216Z [32mINFO[39m  [Status message]: Saved 20 listings (20 jobs). Found this useful? A short review on the Actor's Store page helps others find it.
+[36m[apify.unstop-scraper runId:ATg95P553pyhOgHAc][0m -> Status: SUCCEEDED, Message: Saved 20 listings (20 jobs). Found this useful? A short review on the Actor's Store page helps others find it.
+2026-11-26 09:35:37,501 INFO Collection complete source=Unstop found=0 skipped=20
+2026-11-26 09:35:37,510 INFO Starting Actor for source=Foundit actor=deriverge~foundit-jobs-scraper requested_max=20
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> Status: RUNNING, Message: 
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> 2026-11-26T04:05:38.508Z [33mACTOR: [39mPulling container image of build UIFHl7cqV85VKG7hR from registry.
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> 2026-11-26T04:05:39.212Z [33mACTOR: [39mCreating container.
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> 2026-11-26T04:05:39.266Z [33mACTOR: [39mStarting container.
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> 2026-11-26T04:05:39.266Z [33mACTOR: [39mRunning under "LIMITED_PERMISSIONS".
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> 2026-11-26T04:05:40.354Z [32mINFO[39m  System info[90m {"apifyVersion":"3.7.2","apifyClientVersion":"2.26.0","crawleeVersion":"3.18.2","osType":"Linux","nodeVersion":"v22.23.4"}[39m
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> 2026-11-26T04:05:40.464Z [32mINFO[39m  Reading Foundit India: "IT jobs" in India...
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> 2026-11-26T04:05:41.017Z [33mWARN[39m  India: "IT jobs" in India matches 10,998 jobs, but Foundit shows at most 10,000 per search. Add locations, keywords, experience or a posted-within filter to split it.
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> 2026-11-26T04:05:43.495Z [32mINFO[39m  [Status message]: 20 jobs returned
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> 2026-11-26T04:05:43.709Z [32mINFO[39m  Done: 20 jobs returned, 20 with full details.
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> Status: RUNNING, Message: 20 jobs returned
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> 2026-11-26T04:05:43.790Z [32mINFO[39m  Done: 20 items, 1 pages, 100.0 % success, 3.2 s
+[36m[apify.foundit-jobs-scraper runId:MJSW98hkl5hUhf4gh][0m -> Status: SUCCEEDED, Message: 20 jobs returned
+2026-11-26 09:35:52,682 ERROR Collector COLLECTOR1 source Foundit failed: could not determine data type of parameter $14
+{
+  "source": "CutShort",
+  "records_found": 0,
+  "records_skipped": 4,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "source": "Unstop",
+  "records_found": 0,
+  "records_skipped": 20,
+  "found": 0,
+  "inserted": 0,
+  "updated": 0
+}
+{
+  "collector": "COLLECTOR1",
+  "target_per_portal": 20,
+  "succeeded": 2,
+  "failed": 2,
+  "partial_success": true,
+  "results": [
+    {
+      "source": "CutShort",
+      "records_found": 0,
+      "records_skipped": 4,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    },
+    {
+      "source": "Unstop",
+      "records_found": 0,
+      "records_skipped": 20,
+      "found": 0,
+      "inserted": 0,
+      "updated": 0
+    }
+  ],
+  "failures": [
+    {
+      "source": "Wellfound",
+      "error": "Actor run did not succeed: FAILED"
+    },
+    {
+      "source": "Foundit",
+      "error": "could not determine data type of parameter $14"
+    }
+  ]
+}

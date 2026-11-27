@@ -1,0 +1,87 @@
+Stage: six_portals
+Started: 2026-11-26T05:40:36.339908+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_six_portals.py --source all --max-results 20 --delay 2 --hours-old 48
+
+2026-11-26 11:10:37,860 INFO Starting jobicy (1/5)
+2026-11-26 11:10:42,871 INFO Database connection pool initialized (engine=postgres, min_size=1, max_size=5)
+2026-11-26 11:10:43,840 INFO Jobicy: found=0 inserted=0 updated=0 invalid=0
+2026-11-26 11:10:45,853 INFO Starting arbeitnow (2/5)
+2026-11-26 11:10:49,519 INFO Arbeitnow: found=2 inserted=2 updated=0 invalid=0
+2026-11-26 11:10:51,522 INFO Starting we-work-remotely (3/5)
+2026-11-26 11:10:55,049 ERROR we-work-remotely failed
+Traceback (most recent call last):
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\scripts\run_six_portals.py", line 364, in main
+    result = store(PORTALS[source][0],raw,args.max_results,args.hours_old,args.dry_run)
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\scripts\run_six_portals.py", line 188, in store
+    result = save_jobs(name, base_url(name), normalized)
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\collectors\repository.py", line 289, in save_jobs
+    outcome = upsert_job(cursor, source_id, job, naukri_source_ids=naukri_source_ids)
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\collectors\repository.py", line 166, in upsert_job
+    update_existing_job(cursor, existing[0], job)
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\collectors\repository.py", line 88, in update_existing_job
+    cursor.execute(f"""
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.IndeterminateDatatype: could not determine data type of parameter $14
+2026-11-26 11:10:57,090 INFO Starting remote-ok (4/5)
+2026-11-26 11:11:00,184 ERROR remote-ok failed
+Traceback (most recent call last):
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\scripts\run_six_portals.py", line 364, in main
+    result = store(PORTALS[source][0],raw,args.max_results,args.hours_old,args.dry_run)
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\scripts\run_six_portals.py", line 188, in store
+    result = save_jobs(name, base_url(name), normalized)
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\collectors\repository.py", line 289, in save_jobs
+    outcome = upsert_job(cursor, source_id, job, naukri_source_ids=naukri_source_ids)
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\collectors\repository.py", line 166, in upsert_job
+    update_existing_job(cursor, existing[0], job)
+  File "E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\collectors\repository.py", line 88, in update_existing_job
+    cursor.execute(f"""
+  File "C:\Users\austi\AppData\Local\Programs\Python\Python310\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.IndeterminateDatatype: could not determine data type of parameter $14
+2026-11-26 11:11:02,190 INFO Starting working-nomads (5/5)
+2026-11-26 11:11:04,440 INFO Working Nomads: found=0 inserted=0 updated=0 invalid=0
+{
+  "selected_sources": [
+    "jobicy",
+    "arbeitnow",
+    "we-work-remotely",
+    "remote-ok",
+    "working-nomads"
+  ],
+  "succeeded": 3,
+  "failed": 2,
+  "results": [
+    {
+      "source": "Jobicy",
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    },
+    {
+      "source": "Arbeitnow",
+      "found": 2,
+      "inserted": 2,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    },
+    {
+      "source": "Working Nomads",
+      "found": 0,
+      "inserted": 0,
+      "updated": 0,
+      "invalid_records_skipped": 0
+    }
+  ],
+  "failures": [
+    {
+      "source": "we-work-remotely",
+      "error": "could not determine data type of parameter $14"
+    },
+    {
+      "source": "remote-ok",
+      "error": "could not determine data type of parameter $14"
+    }
+  ]
+}

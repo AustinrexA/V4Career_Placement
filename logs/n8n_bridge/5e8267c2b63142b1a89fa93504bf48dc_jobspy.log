@@ -1,0 +1,420 @@
+Stage: jobspy
+Started: 2026-11-26T03:48:45.600845+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_jobspy.py --roles "Software Engineer" "Software Developer" "Graduate Engineer Trainee" "Graduate Trainee" "Cloud Engineer" "IT Support Engineer" "Hr Executive" "Data Analyst" "Data Analyst Intern" "Business Analyst" "Product Analyst" "Data Engineer" --locations Chennai Bangalore Hyderabad --sites indeed naukri linkedin glassdoor bayt --results-per-site 15 --hours-old 48 --restart
+
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+Progress reset: starting from the first role/location combination.
+Starting JobSpy: indeed, naukri, linkedin, glassdoor, bayt
+Time budget: no overall limit (40-second per-search timeout remains)
+Requested per site/search: 15
+Database mode: LIVE WRITE using V4Career .env database
+Search combinations available: 36
+[completed] Software Engineer | Chennai: 75 raw rows in 25.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=15, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Software Engineer | Bangalore: 75 raw rows in 23.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin | Software Engineer | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Software Engineer | Hyderabad: 70 raw rows in 21.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Software Developer | Chennai: 75 raw rows in 26.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=4, inserted=4, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Software Developer | Bangalore: 75 raw rows in 25.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin | Software Developer | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Software Developer | Hyderabad: 60 raw rows in 12.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=4, inserted=4, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Graduate Engineer Trainee | Chennai: 46 raw rows in 20.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=15, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Graduate Engineer Trainee | Bangalore: 50 raw rows in 22.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin | Graduate Engineer Trainee | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Graduate Engineer Trainee | Hyderabad: 32 raw rows in 14.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Graduate Trainee | Chennai: 37 raw rows in 22.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Graduate Trainee | Bangalore: 50 raw rows in 20.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin | Graduate Trainee | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Graduate Trainee | Hyderabad: 35 raw rows in 22.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin | Cloud Engineer | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Cloud Engineer | Chennai: 70 raw rows in 19.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=9, inserted=9, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Naukri: found=9, inserted=9, updated=0
+[completed] Cloud Engineer | Bangalore: 75 raw rows in 25.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin | Cloud Engineer | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Cloud Engineer | Hyderabad: 60 raw rows in 9.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] IT Support Engineer | Chennai: 75 raw rows in 22.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Indeed: found=9, inserted=9, updated=0
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] IT Support Engineer | Bangalore: 75 raw rows in 26.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved LinkedIn Jobs: found=8, inserted=8, updated=0
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] IT Support Engineer | Hyderabad: 75 raw rows in 24.9s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin | Hr Executive | Chennai
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Hr Executive | Chennai: 70 raw rows in 18.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=15, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Naukri: found=14, inserted=14, updated=0
+[completed] Hr Executive | Bangalore: 75 raw rows in 23.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Naukri: found=13, inserted=13, updated=0
+[BLOCKED] linkedin | Hr Executive | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Hr Executive | Hyderabad: 60 raw rows in 11.4s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Naukri: found=10, inserted=10, updated=0
+[completed] Data Analyst | Chennai: 61 raw rows in 26.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=8, inserted=8, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Indeed: found=6, inserted=6, updated=0
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin | Data Analyst | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Data Analyst | Bangalore: 60 raw rows in 14.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Data Analyst | Hyderabad: 75 raw rows in 28.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Naukri: found=4, inserted=4, updated=0
+[completed] Data Analyst Intern | Chennai: 41 raw rows in 23.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved LinkedIn Jobs: found=5, inserted=5, updated=0
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Data Analyst Intern | Bangalore: 37 raw rows in 26.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Naukri: found=2, inserted=2, updated=0
+[completed] Data Analyst Intern | Hyderabad: 24 raw rows in 13.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Business Analyst | Chennai: 67 raw rows in 23.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=7, inserted=7, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Business Analyst | Bangalore: 75 raw rows in 25.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Indeed: found=6, inserted=6, updated=0
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Business Analyst | Hyderabad: 75 raw rows in 23.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Naukri: found=3, inserted=3, updated=0
+[completed] Product Analyst | Chennai: 75 raw rows in 23.4s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=15, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Indeed: found=5, inserted=5, updated=0
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin | Product Analyst | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Product Analyst | Bangalore: 70 raw rows in 20.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved LinkedIn Jobs: found=7, inserted=7, updated=0
+[BLOCKED] linkedin | Product Analyst | Hyderabad
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Product Analyst | Hyderabad: 70 raw rows in 19.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved LinkedIn Jobs: found=5, inserted=5, updated=0
+[completed] Data Engineer | Chennai: 75 raw rows in 23.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=6, inserted=6, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin | Data Engineer | Bangalore
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+[partial (one or more portals blocked)] Data Engineer | Bangalore: 60 raw rows in 11.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+[completed] Data Engineer | Hyderabad: 75 raw rows in 26.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Naukri: IndeterminateDatatype: could not determine data type of parameter $14
+
+--- JOBSPY RUN SUMMARY ---
+Elapsed seconds: 904.4
+Completed Searches: 36
+Blocked Searches: 12
+Raw Rows: 2255
+Combined Unique Rows: 1354
+Validated: 204
+Inserted: 204
+Updated: 0
+Duplicates In Run: 839
+Invalid Rows: 329
+Timed Out Searches: 0
+Failed Searches: 0
+Db Errors: 110
+Combined CSV: E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\jobspy_results\jobspy_combined_latest.csv
+Resume progress: E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\jobspy_results\jobspy_progress.json (use --restart to start over)
+WARNING: one or more database saves failed; see messages above.

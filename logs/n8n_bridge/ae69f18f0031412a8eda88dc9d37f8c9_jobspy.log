@@ -1,0 +1,516 @@
+Stage: jobspy
+Started: 2026-11-26T05:25:04.916409+00:00
+Command: C:\Users\austi\AppData\Local\Programs\Python\Python310\python.exe scripts/run_jobspy.py --roles "Software Engineer" "Software Developer" "Graduate Engineer Trainee" "Graduate Trainee" "Cloud Engineer" "IT Support Engineer" "Hr Executive" "Data Analyst" "Data Analyst Intern" "Business Analyst" "Product Analyst" "Data Engineer" --locations Chennai Bangalore Hyderabad --sites indeed naukri linkedin glassdoor bayt --results-per-site 15 --hours-old 48 --restart
+
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.bayt:response status code 502
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+Progress reset: starting from the first role/location combination.
+Starting JobSpy: indeed, naukri, linkedin, glassdoor, bayt
+Time budget: no overall limit (40-second per-search timeout remains)
+Requested per site/search: 15
+Database mode: LIVE WRITE using V4Career .env database
+Search combinations available: 36
+[BLOCKED] linkedin, naukri | Software Engineer | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Engineer | Chennai: 55 raw rows in 23.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Software Engineer | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Engineer | Bangalore: 60 raw rows in 28.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin, naukri | Software Engineer | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Engineer | Hyderabad: 55 raw rows in 21.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin, naukri | Software Developer | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Developer | Chennai: 55 raw rows in 21.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Software Developer | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Developer | Bangalore: 60 raw rows in 20.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Software Developer | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Software Developer | Hyderabad: 60 raw rows in 29.0s
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Graduate Engineer Trainee | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Engineer Trainee | Chennai: 31 raw rows in 27.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin, naukri | Graduate Engineer Trainee | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Engineer Trainee | Bangalore: 19 raw rows in 11.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Graduate Engineer Trainee | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Engineer Trainee | Hyderabad: 32 raw rows in 27.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Graduate Trainee | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Trainee | Chennai: 22 raw rows in 24.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved LinkedIn Jobs: found=3, inserted=3, updated=0
+[BLOCKED] naukri | Graduate Trainee | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] bayt: response status code 502
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Trainee | Bangalore: 29 raw rows in 24.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin, naukri | Graduate Trainee | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Graduate Trainee | Hyderabad: 20 raw rows in 18.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Cloud Engineer | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Cloud Engineer | Chennai: 60 raw rows in 23.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Cloud Engineer | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Cloud Engineer | Bangalore: 60 raw rows in 25.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Cloud Engineer | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Cloud Engineer | Hyderabad: 60 raw rows in 26.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin, naukri | IT Support Engineer | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] IT Support Engineer | Chennai: 45 raw rows in 12.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DB saved Bayt: found=15, inserted=15, updated=0
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | IT Support Engineer | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] IT Support Engineer | Bangalore: 60 raw rows in 25.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | IT Support Engineer | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] IT Support Engineer | Hyderabad: 60 raw rows in 24.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[BLOCKED] linkedin, naukri | Hr Executive | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Hr Executive | Chennai: 55 raw rows in 18.5s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Hr Executive | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Hr Executive | Bangalore: 60 raw rows in 27.9s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Hr Executive | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Hr Executive | Hyderabad: 60 raw rows in 25.9s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved LinkedIn Jobs: found=6, inserted=6, updated=0
+[BLOCKED] linkedin, naukri | Data Analyst | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst | Chennai: 31 raw rows in 12.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin, naukri | Data Analyst | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst | Bangalore: 45 raw rows in 10.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Data Analyst | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst | Hyderabad: 60 raw rows in 27.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Data Analyst Intern | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+ERROR:jobspy.naukri:response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst Intern | Chennai: 27 raw rows in 21.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin, naukri | Data Analyst Intern | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst Intern | Bangalore: 25 raw rows in 18.1s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Data Analyst Intern | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Analyst Intern | Hyderabad: 23 raw rows in 13.9s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Business Analyst | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Business Analyst | Chennai: 54 raw rows in 24.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin, naukri | Business Analyst | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Business Analyst | Bangalore: 45 raw rows in 11.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Business Analyst | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Business Analyst | Hyderabad: 60 raw rows in 23.2s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Product Analyst | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Product Analyst | Chennai: 60 raw rows in 24.0s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved LinkedIn Jobs: found=8, inserted=8, updated=0
+[BLOCKED] naukri | Product Analyst | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Product Analyst | Bangalore: 60 raw rows in 25.7s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Product Analyst | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Product Analyst | Hyderabad: 60 raw rows in 25.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] linkedin, naukri | Data Engineer | Chennai
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  [portal error] linkedin: response status code 429 (blocked: use a proxy)
+  linkedin: response status code 429 (blocked: use a proxy)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Engineer | Chennai: 55 raw rows in 21.8s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Bayt: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Data Engineer | Bangalore
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Engineer | Bangalore: 60 raw rows in 25.3s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for Indeed: IndeterminateDatatype: could not determine data type of parameter $14
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+[BLOCKED] naukri | Data Engineer | Hyderabad
+  [portal error] naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+  naukri: response status code 406 (recaptcha required): the address is rate limited, or the request token was rejected (the public key in jobspy/naukri/constant.py may be out of date)
+[partial (one or more portals blocked)] Data Engineer | Hyderabad: 60 raw rows in 25.6s
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  Skipped invalid CSV row: missing, unparseable, or older than the 48-hour freshness window
+  DATABASE SAVE FAILED for Glassdoor: IndeterminateDatatype: could not determine data type of parameter $14
+  DB saved Indeed: found=1, inserted=1, updated=0
+  DATABASE SAVE FAILED for LinkedIn Jobs: IndeterminateDatatype: could not determine data type of parameter $14
+
+--- JOBSPY RUN SUMMARY ---
+Elapsed seconds: 903.0
+Completed Searches: 36
+Blocked Searches: 36
+Raw Rows: 1743
+Combined Unique Rows: 1103
+Validated: 33
+Inserted: 33
+Updated: 0
+Duplicates In Run: 589
+Invalid Rows: 308
+Timed Out Searches: 0
+Failed Searches: 0
+Db Errors: 99
+Combined CSV: E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\jobspy_results\jobspy_combined_latest.csv
+Resume progress: E:\copy1\V4Career_dedup_plus_pre_scraping_preview\V4Career_url_hash_deduplication_update\V4Career_without_credits_badge\jobspy_results\jobspy_progress.json (use --restart to start over)
+WARNING: one or more database saves failed; see messages above.
